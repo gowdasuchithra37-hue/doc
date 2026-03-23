@@ -1,0 +1,5 @@
+FROM ubantu
+MAINTAINER Suchithra
+RUN apt-get update
+CMD ["echo","haiiii hello"]
+
